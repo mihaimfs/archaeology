@@ -1,23 +1,89 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Archaeology — Panorame 360°</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archaeology — 360° Interactive Documentation</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
-    h2 { color: #444; margin-top: 28px; }
-    ul { list-style: none; padding: 0; }
-    li { margin: 10px 0; }
-    a { display: inline-block; padding: 10px 16px; background: #f4f6f8; border: 1px solid #d0d7de; border-radius: 6px; text-decoration: none; color: #0969da; font-weight: 500; }
-    a:hover { background: #eaeef2; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2328;
+      background-color: #ffffff;
+    }
+    h1 {
+      border-bottom: 2px solid #d0d7de;
+      padding-bottom: 12px;
+      margin-bottom: 8px;
+      font-size: 1.8rem;
+    }
+    .subtitle {
+      color: #59636e;
+      margin-top: 0;
+      margin-bottom: 32px;
+      font-size: 0.95rem;
+    }
+    h2 {
+      color: #24292f;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      font-size: 1.25rem;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    li {
+      margin: 12px 0;
+    }
+    a.site-card {
+      display: block;
+      padding: 14px 18px;
+      background: #f6f8fa;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #0969da;
+      font-weight: 600;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    a.site-card:hover {
+      background: #eef2f6;
+      border-color: #0969da;
+    }
+    .meta {
+      display: block;
+      font-weight: 400;
+      font-size: 0.88rem;
+      color: #59636e;
+      margin-top: 4px;
+    }
   </style>
 </head>
 <body>
-  <h1>Archaeology — Documentare 360°</h1>
-  <h2>Proiect: ArheoMNIR</h2>
+  <h1>Archaeology — 360° Interactive Documentation</h1>
+  <p class="subtitle">Aerial and terrestrial panoramic surveys of archaeological research sites</p>
+
+  <h2>Project: ArheoMNIR</h2>
   <ul>
-    <li><a href="arheo-mnir/petricani-2026/">Șantierul Petricani — Campania 2026</a></li>
+    <li>
+      <a class="site-card" href="arheo-mnir/petricani-2026/">
+        Petricani Archaeological Site — 2026 Campaign
+        <span class="meta">Bucharest, Șos. Petricani no. 5A • Chronological virtual tour (9 stations: Oct – Dec 2026)</span>
+      </a>
+    </li>
+    <!-- Când vei publica și campania din 2025, șterge semnele de comentariu din jurul blocului de mai jos:
+    <li>
+      <a class="site-card" href="arheo-mnir/petricani-2025/">
+        Petricani Archaeological Site — 2025 Campaign
+        <span class="meta">Bucharest, Șos. Petricani no. 5A • Preventive archaeological excavations</span>
+      </a>
+    </li>
+    -->
   </ul>
 </body>
 </html>
